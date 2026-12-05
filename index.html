@@ -9,8 +9,10 @@
 
   <style>
     :root {
-      --bg: #fbfbfc;
-      --card: #ffffff;
+      /*--bg: #f4f1ea;*/
+      --bg: #f4f1ea;
+      --card: #fcfaf5;
+      /*Экскурсия по Европе*/
       --accent: #2f6b8f;
       --accent-2: #f0a500;
       --muted: #6b6b6b;
@@ -335,6 +337,56 @@
       background-color: #c0392b;
       /* Потемнение при наведении */
     }
+
+
+
+
+
+
+    /* -------------------------------------- */
+    /* Контейнер: строгая сетка из 5 равных колонок в одну линию */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      /* 5 плиток в один ряд */
+      gap: 4px;
+      /* Расстояние между плитками */
+      padding: 20px 0;
+    }
+
+    /* Сама квадратная плитка-картинка */
+    .gallery img {
+      width: 100%;
+      /* Занимает всю ширину своей колонки */
+      aspect-ratio: 1 / 1;
+      /* Делает плитку идеальным квадратом */
+      object-fit: contain;
+      /* Вписывает картинку целиком, не обрезая верх и низ */
+
+      /* Оформление плитки */
+      /*background-color: #ffffff;
+      border: 1px solid #e0e0e0; */
+      background-color: transparent;
+      border: 1px solid transparent;
+
+      border-radius: 12px;
+      padding: 12px;
+      /* Внутренний отступ, чтобы рисунок не упирался в края */
+      box-sizing: border-box;
+      /* Чтобы padding не ломал размеры квадрата */
+      cursor: pointer;
+
+      /* Плавная анимация */
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    /* Реакция при наведении мыши */
+    .gallery img:hover {
+      transform: translateY(-6px) scale(1.04);
+      /* Легкий подъем и увеличение */
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+      border-color: #999999;
+    }
   </style>
 </head>
 
@@ -356,9 +408,9 @@
         <nav aria-label="Главное навигационное меню">
           <ul id="mainMenu">
             <li><a href="index.html">Главная</a></li>
-            <li><a href="index_cropped_BaseTemplate_route.html">Маршрут</a></li>
-            <li><a href="index_cropped_BaseTemplate_quiz.html">Викторина</a></li>
-            <li><a href="index_cropped_BaseTemplate_about.html">О проекте</a></li>
+            <li><a href="quiz.html">Маршрут</a></li>
+            <li><a href="quiz.html">Викторина</a></li>
+            <li><a href="quiz.html">О проекте</a></li>
           </ul>
         </nav>
       </div>
@@ -371,6 +423,27 @@
       <h1 id="heroTitle">Экскурсия по Европе</h1>
       <div class="small">Образовательный проект, создающий целостный маршрут по ключевым городам Европы.</div>
     </section>
+
+
+
+    <div class="gallery">
+      <a href="index5.html">
+        <img src="London_Transparent.png" alt="Лондон">
+      </a>
+      <a href="prague.html">
+        <img src="Prague_Transparent.png" alt="Прага">
+      </a>
+      <a href="paris.html">
+        <img src="ParisSQ_transparent.png" alt="Париж">
+      </a>
+      <a href="rome.html">
+        <img src="RomePNG_Transparent.png" alt="Рим">
+      </a>
+      <a href="amsterdam.html">
+        <img src="Amsterdam_Transparent.png" alt="Амстердам">
+      </a>
+    </div>
+
 
     <section id="home-details" class="hero" aria-labelledby="heroTitle2">
       <div>
@@ -501,7 +574,7 @@
 
   <footer class="container">
     <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
-      <div>© 2025 — Экскурсия по Праге · Проект для школы · 9 класс</div>
+      <div>© 2025 — Экскурсия по Праге · Проект для школы · 10 класс</div>
       <div class="small">Контакты автора: email@example.com</div>
     </div>
   </footer>
